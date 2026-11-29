@@ -1,0 +1,19 @@
+{
+  "run_id": "20261127-212500_team_blend_lnb40_dev56_v26w",
+  "submission": "submissions/sub_team_blend_lnb40_dev56_v26w.csv",
+  "parent": "20261127-162830_team_blend_lnb39_swproto_g2q_mlp",
+  "cv_map5_shared_8split": 0.88860,
+  "public_lb": 0.88734,
+  "weights": {
+    "dev_bg_swproto_lgb_lprop": 0.14,
+    "dev_bg_swproto_mlp_lprop": 0.14,
+    "dev_v10_swproto_lgb_lprop": 0.14,
+    "dev_v10_swproto_mlp_lprop": 0.14,
+    "exp_v26_fullbg_sw2152_proto": 0.132,
+    "exp_v25_fullbg_sw2152_lda512": 0.110,
+    "exp_v24_fullbg_sw2152": 0.088,
+    "exp_v19_bgclean_v2": 0.066,
+    "exp_v17_bgclean_conn": 0.044
+  },
+  "notes": "Final Team NeuerXjensen best Public LB 0.88734 (tied #1). 56% Pipeline B (sw_proto + G2Q + LGB/MLP + sw_qq lprop) + 44% Pipeline A (v26-weighted 5-model monotone LGB ensemble) in calibrated linear probability space."
+}
